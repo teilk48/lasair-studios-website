@@ -1,5 +1,33 @@
 const curatedProducts = [
   {
+    id: '4631639260', category: 'wood-slate', tag: 'Personalised', name: 'Celtic Thistle Lazy Susan', price: 'From £25.00', material: 'Engraved bamboo · 32 cm',
+    etsy: 'https://lasairstudio.etsy.com/uk/listing/4631639260/personalised-bamboo-lazy-susan-32-cm',
+    description: 'A smooth bamboo Lazy Susan engraved with an intricate Celtic knot and Scottish thistle border. Choose the finished border design on its own or add personalised wording to the centre for a distinctive serving piece or gift.',
+    specs: ['32 cm diameter', 'Natural bamboo with a rotating base', 'Permanent laser-engraved Celtic border', 'Optional personalised centre engraving'],
+    images: ['https://i.etsystatic.com/68525798/r/il/876f63/9023806789/il_fullxfull.9023806789_5scn.jpg','https://i.etsystatic.com/68525798/r/il/022d80/9023671971/il_fullxfull.9023671971_scsk.jpg','https://i.etsystatic.com/68525798/r/il/2da796/8975866440/il_fullxfull.8975866440_e3rx.jpg','https://i.etsystatic.com/68525798/r/il/56eef7/9023671771/il_fullxfull.9023671771_3y2r.jpg']
+  },
+  {
+    id: '4631718548', category: 'wood-slate', tag: 'Personalised', name: 'Personalised Slate Serving Platter', price: '£15.00', material: 'Engraved natural slate · 35 × 15 cm',
+    etsy: 'https://lasairstudio.etsy.com/uk/listing/4631718548/personalised-slate-serving-platter-35-x',
+    description: 'A natural slate serving platter individually engraved with your wording or artwork. Finished with food-safe mineral oil and padded feet, it makes a thoughtful personalised piece for cheese, charcuterie, desserts or gifting.',
+    specs: ['35 × 15 cm natural slate', 'Personalised laser engraving', 'Sealed with food-safe mineral oil', 'Padded feet help protect surfaces'],
+    images: ['https://i.etsystatic.com/68525798/r/il/eeb2f5/9024341817/il_fullxfull.9024341817_o2eh.jpg','https://i.etsystatic.com/68525798/r/il/55c3bd/8976537194/il_fullxfull.8976537194_ehvs.jpg','https://i.etsystatic.com/68525798/r/il/9e8dd2/9024341855/il_fullxfull.9024341855_752p.jpg','https://i.etsystatic.com/68525798/r/il/5cc744/8976537176/il_fullxfull.8976537176_nqbs.jpg']
+  },
+  {
+    id: '4638893572', category: 'wood-slate', tag: 'Wall mirror', name: 'Highland Cow Engraved Mirror', price: '£49.99', material: 'Engraved glass & veneered MDF · 45 × 30 cm',
+    etsy: 'https://lasairstudio.etsy.com/uk/listing/4638893572/highland-cow-engraved-wall-mirror-45-30',
+    description: 'A Highland cow stands amongst wild grasses on this portrait mirror, laser engraved low on the glass to leave generous reflective space above. The warm rustic woodgrain frame brings Scottish character to a hallway, bedroom or living room.',
+    specs: ['Mirror glass: 45 × 30 cm', 'Overall size: approximately 49 × 34 cm', 'Rustic veneered MDF frame', 'Laser engraved in Scotland'],
+    images: ['https://i.etsystatic.com/68525798/r/il/8fc3ff/9030304570/il_fullxfull.9030304570_dczu.jpg','https://i.etsystatic.com/68525798/r/il/d6c88e/9078133227/il_fullxfull.9078133227_rz58.jpg','https://i.etsystatic.com/68525798/r/il/c21979/9030304528/il_fullxfull.9030304528_6pv3.jpg','https://i.etsystatic.com/68525798/r/il/f02c90/9078133225/il_fullxfull.9078133225_cr3o.jpg']
+  },
+  {
+    id: '4638908022', category: 'wood-slate', tag: 'Wall mirror', name: 'Red Deer Stag Engraved Mirror', price: '£59.99', material: 'Engraved glass & veneered MDF · 45 × 30 cm',
+    etsy: 'https://lasairstudio.etsy.com/uk/listing/4638908022/red-deer-stag-engraved-wall-mirror-45-30',
+    description: 'A red deer stag with sweeping antlers stands among pines on this portrait mirror. The large woodland engraving is picked out with paint for fine detail and set in a warm rustic woodgrain frame.',
+    specs: ['Mirror glass: 45 × 30 cm', 'Overall size: approximately 49 × 34 cm', 'Engraved glass with painted detail', 'Rustic veneered MDF frame'],
+    images: ['https://i.etsystatic.com/68525798/r/il/7c0bab/9030418132/il_fullxfull.9030418132_28qx.jpg','https://i.etsystatic.com/68525798/r/il/ef1c47/9078239489/il_fullxfull.9078239489_fx7z.jpg','https://i.etsystatic.com/68525798/r/il/97142b/9078239467/il_fullxfull.9078239467_pahv.jpg','https://i.etsystatic.com/68525798/r/il/d4d6a0/9030411128/il_fullxfull.9030411128_i2df.jpg']
+  },
+  {
     id: '4626933476', category: 'wood-slate', tag: 'Wall mirror', name: 'Highland Cow Engraved Mirror', price: '£59.99', material: 'Engraved mirror & pine · 45 × 30 cm',
     etsy: 'https://lasairstudio.etsy.com/uk/listing/4626933476/highland-cow-engraved-wall-mirror-45-x',
     description: 'A portrait wall mirror engraved with a Highland cow among wild grasses. Its warm light-oak pine frame and detailed lower-panel design bring Scottish character to a hallway, bedroom or living space while leaving plenty of reflective area for everyday use.',
